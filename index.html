@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfólio</title>
+  <link rel="shortcut icon" href="download.jpg" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Portfólio de Caio Luciano — desenvolvedor & designer. Projetos, skills e contato." />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">Caio <strong>Luciano</strong></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#sobremim">Sobre</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="controls">
+        <button id="themeToggle" class="btn-icon" aria-label="Alternar tema">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <button id="menuBtn" class="btn-icon mobile-only" aria-label="Abrir menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="mobile-menu" aria-hidden="true">
+      <button id="closeMenu" class="close-btn" aria-label="Fechar menu"><i class="fa-solid fa-x"></i></button>
+      <ul class="mobile-nav">
+        <li><a href="#sobremim" class="mobile-link">Sobre</a></li>
+        <li><a href="#skills" class="mobile-link">Skills</a></li>
+        <li><a href="#projetos" class="mobile-link">Projetos</a></li>
+        <li><a href="#contato" class="mobile-link">Contato</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Olá — eu sou</p>
+          <h1 class="hero-title">Caio <span>Luciano</span></h1>
+          <p class="hero-sub">Desenvolvedor &amp; Designer — crio interfaces e aplicações com foco em experiência e performance.</p>
+          <div class="hero-ctas">
+            <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+            <a href="#contato" class="btn btn-ghost">Entrar em contato</a>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-hidden="false">
+          <div class="avatar-ring">
+            <img src="minhafoto.jpeg" alt="Foto Caio Luciano" class="avatar" />
+            <div class="ring-decor"></div>
+          </div>
+          <ul class="quick-info">
+            <li><strong>Local:</strong> Minas Gerais, BR</li>
+            
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobremim" class="section about">
+      <div class="container">
+        <h2 class="section-title">Sobre mim</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>Sou desenvolvedor apaixonado por criar soluções que unem design e usabilidade. Trabalho com front-end moderno, APIs e automação. Gosto de entregar código limpo, performance e interfaces acessíveis.</p>
+            <p>Minha abordagem é orientada a resultados: prototipação rápida, validação com usuários e iteração contínua.</p>
+
+            <div class="meta">
+              <div><strong>Nome:</strong> Caio Luciano</div>
+              <div><strong>Email:</strong> caiolulucianodm2@gmail.com</div>
+              <div><strong>Localização:</strong> Minas Gerais, Brasil</div>
+            </div>
+          </div>
+
+          <div class="about-visual">
+            <div class="card-floating">
+              <h4>Atuo com</h4>
+              <p>HTML, CSS, JavaScript, C#, MySQL, Linux, boas práticas e design centrado no usuário.</p>
+              <div class="skills-inline">
+                <span>HTML</span><span>CSS</span><span>JS</span><span>C#</span><span>MySQL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Minhas Skills</h2>
+
+        <div class="skills-cards">
+          <article class="skill">
+            <div class="skill-head">
+              <div class="skill-name">HTML5</div>
+              <div class="skill-value">90%</div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-fill="90"></div>
+            </div>
+          </article>
+
+          <article class="skill">
+            <div class="skill-head">
+              <div class="skill-name">CSS3</div>
+              <div class="skill-value">85%</div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-fill="85"></div>
+            </div>
+          </article>
+
+          <article class="skill">
+            <div class="skill-head">
+              <div class="skill-name">JavaScript</div>
+              <div class="skill-value">75%</div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-fill="75"></div>
+            </div>
+          </article>
+
+          <article class="skill">
+            <div class="skill-head">
+              <div class="skill-name">C#</div>
+              <div class="skill-value">70%</div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-fill="70"></div>
+            </div>
+          </article>
+
+          <article class="skill">
+            <div class="skill-head">
+              <div class="skill-name">MySQL</div>
+              <div class="skill-value">80%</div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-fill="80"></div>
+            </div>
+          </article>
+
+          <article class="skill">
+            <div class="skill-head">
+              <div class="skill-name">Linux</div>
+              <div class="skill-value">65%</div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-fill="65"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="section projects">
+      <div class="container">
+        <h2 class="section-title">Projetos</h2>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-media">
+                <img src="tulen.png" alt="" height="160px" width="387px">
+              <div class="placeholder"></div>
+            </div>
+            <div class="project-body">
+              <h3>Projeto 1</h3>
+              <p>Descrição breve do projeto e tecnologias utilizadas — foco em performance e acessibilidade.</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-outline">Ver demo</a>
+                <a href="#" class="btn btn-secondary">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+                <img src="bitmap.png" alt="" height="160px" width="387px">
+              <div class="placeholder"></div>
+            </div>
+            <div class="project-body">
+              <h3>Projeto 2</h3>
+              <p>Aplicação com API, autenticação e deploy. Interface responsiva e testes básicos.</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-outline">Ver demo</a>
+                <a href="#" class="btn btn-secondary">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+                <img src="belala.png" alt="" height="160px" width="387px">
+              <div class="placeholder"></div>
+            </div>
+            <div class="project-body">
+              <h3>Projeto 3</h3>
+              <p>Automação backend e integração com banco de dados. Monitoramento e logs.</p>
+              <div class="project-actions">
+                <a href="#" class="btn btn-outline">Ver demo</a>
+                <a href="#" class="btn btn-secondary">Código</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section contact">
+      <div class="container">
+        <h2 class="section-title">Contato</h2>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Vamos conversar?</h3>
+            <p>Se tiver um projeto, dúvida ou oportunidade, me envie uma mensagem.</p>
+
+            <div class="contact-cards">
+              <div class="info-card"><i class="fa-solid fa-envelope"></i><div>caiolulucianodm2@email.com</div></div>
+              <div class="info-card"><i class="fa-solid fa-phone"></i><div>(31)984012901</div></div>
+              <div class="info-card"><i class="fa-solid fa-map-marker-alt"></i><div>Minas Gerais, Brasil</div></div>
+            </div>
+
+            <div class="social-row">
+              <a class="social" href="https://www.linkedin.com/in/caio-martins-b40ba2313" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+              <a class="social" href="https://github.com/CaioLuciano" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a class="social" href="https://www.instagram.com/caiolucianodm" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+
+          <form id="contactForm" class="contact-form" novalidate>
+            <label>
+              <span>Nome</span>
+              <input type="text" name="name" required placeholder="Seu nome">
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required placeholder="seu@email.com">
+            </label>
+
+            <label>
+              <span>Mensagem</span>
+              <textarea name="message" rows="5" required placeholder="Escreva uma mensagem"></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+              <div id="formStatus" class="form-status" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Caio Luciano — Todos os direitos reservados.</div>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
